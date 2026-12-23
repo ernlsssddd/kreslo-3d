@@ -12,7 +12,7 @@ const NAMES = [
 ] as const
 type Name = (typeof NAMES)[number]
 const FILES = Object.fromEntries(NAMES.map((n) => [n, url(n)])) as Record<Name, string>
-useTexture.preload(FILES as never)
+useTexture.preload(Object.values(FILES))
 
 /** Размер одного повтора текстуры в метрах. */
 const TILE: Record<string, [number, number]> = {
