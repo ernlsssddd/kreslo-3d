@@ -129,6 +129,7 @@ legend output { font-size: 15px; font-weight: 400; color: var(--soft); }
 .summary dt { color: var(--soft); }
 .summary dd { margin: 0; white-space: nowrap; font-feature-settings: 'tnum'; }
 .lead { margin-top: 4px; color: var(--soft); }
+.demo { font-size: 15px; font-weight: 500; }
 .export {
   margin-top: 12px; width: 100%; min-height: 52px; border: 0; border-radius: 11px; background: var(--ink); color: var(--on-ink);
   font-size: 17px; font-weight: 450; cursor: pointer; transition: background-color 0.3s, opacity 0.3s, transform 0.12s;

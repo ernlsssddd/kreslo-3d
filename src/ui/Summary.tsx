@@ -63,6 +63,7 @@ export function Summary() {
       <p className="lead" data-testid="lead" data-days={q.days}>
         {daysRu(q.days)}, готово к {dateRu(q.ready)}
       </p>
+      <p className="demo">Демо, цены условные</p>
       <p className="sr" aria-live="polite">
         {`Цена ${money(q.total)} тенге, срок ${daysRu(q.days)}`}
       </p>

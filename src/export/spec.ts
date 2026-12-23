@@ -92,7 +92,7 @@ export async function exportSpec(c: Config, light: LightId) {
   y += 6
   text('Итого', L, y, 16, true)
   text(`${money(q.total)} тенге`, R, y, 16, true, true)
-  text('Расчёт предварительный. Точную цену и срок подтверждает мастерская.', L, 283, 9, false, false, false)
+  text('Демо, цены и сроки условные.', L, 283, 9, false, false, false)
 
   // вторая загрузка с паузой: некоторые браузеры отбрасывают две подряд
   await new Promise((ok) => setTimeout(ok, 350))
